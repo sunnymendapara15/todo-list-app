@@ -1,0 +1,218 @@
+.app-shell {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+.eyebrow {
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  margin: 0 0 0.35rem;
+  color: #94a3b8;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.status-chip {
+  align-self: flex-start;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid transparent;
+}
+
+.status-chip.success {
+  background: #064e3b;
+  color: #a7f3d0;
+}
+
+.status-chip.error {
+  background: #4c1d1d;
+  color: #fca5a5;
+}
+
+.task-form {
+  background: #111827;
+  border: 1px solid #1f2937;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: #cbd5f5;
+}
+
+.task-form input,
+.task-form textarea {
+  background: #0f172a;
+  border: 1px solid #1f2937;
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  color: #e2e8f0;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.task-form textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+button {
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button.ghost {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid #1f2937;
+}
+
+button.ghost:hover {
+  border-color: #3b82f6;
+  color: #fff;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-bar button {
+  background: #0f172a;
+  border: 1px solid #1f2937;
+}
+
+.filter-bar button.active {
+  border-color: #2563eb;
+  color: #fff;
+}
+
+.task-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.task-card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 180px;
+}
+
+.task-card header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.task-card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.task-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  border: 1px solid #1f2937;
+}
+
+.pill-completed {
+  border-color: #16a34a;
+  color: #86efac;
+}
+
+.pill-secondary {
+  border-color: #475569;
+}
+
+.task-desc {
+  margin-top: 0.5rem;
+  color: #cbd5f5;
+  flex: 1;
+}
+
+.task-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.loading,
+.empty-state {
+  text-align: center;
+  color: #94a3b8;
+}
+
+.field-error {
+  color: #f87171;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .stats {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
